@@ -1,0 +1,42 @@
+
+===== lateral scale 500 | seed 1 =====
+  [before] resting rate 0.1768
+    centre H: alone 0.2793 | iso 0.2764 | ortho 0.2836 | SI evoked +0.067
+    centre V: alone 0.2720 | iso 0.2689 | ortho 0.2653 | SI evoked -0.040
+    lateral onto centre:  same->E 39.36  same->I 45.16  other->E 42.15  other->I 38.59
+  iter   0  loss 1.9400  acc 0.25
+  iter  10  loss 0.9237  acc 0.50
+  iter  20  loss 0.7545  acc 0.50
+  iter  30  loss 0.7073  acc 0.50
+  iter  40  loss 0.6961  acc 0.50
+  iter  50  loss 0.6914  acc 0.50
+  iter  60  loss 0.6888  acc 0.50
+  iter  70  loss 0.6874  acc 0.50
+  iter  80  loss 0.6865  acc 0.75
+  iter  90  loss 0.6856  acc 1.00
+  iter  99  loss 0.6848  acc 0.75
+  [after] resting rate 0.1829
+    centre H: alone 0.2866 | iso 0.2852 | ortho 0.2927 | SI evoked +0.068
+    centre V: alone 0.2652 | iso 0.2597 | ortho 0.2561 | SI evoked -0.048
+    lateral onto centre:  same->E 38.76  same->I 46.25  other->E 40.53  other->I 39.68
+
+===== lateral scale 500 | seed 2 =====
+  [before] resting rate 0.1699
+    centre H: alone 0.2705 | iso 0.2718 | ortho 0.2670 | SI evoked -0.049
+    centre V: alone 0.2647 | iso 0.2611 | ortho 0.2582 | SI evoked -0.034
+    lateral onto centre:  same->E 37.49  same->I 29.87  other->E 37.51  other->I 49.47
+  iter   0  loss 2.7251  acc 0.50
+  iter  10  loss 1.1110  acc 0.50
+  iter  20  loss 0.8050  acc 0.50
+  iter  30  loss 0.7253  acc 0.50
+  iter  40  loss 0.7003  acc 0.50
+  iter  50  loss 0.6958  acc 0.50
+  iter  60  loss 0.6962  acc 0.50
+  iter  70  loss 0.6944  acc 0.50
+  iter  80  loss 0.6939  acc 0.50
+  iter  90  loss 0.6939  acc 0.50
+  iter  99  loss 0.6937  acc 0.50
+  [after] resting rate 0.1619
+    centre H: alone 0.2616 | iso 0.2600 | ortho 0.2555 | SI evoked -0.048
+    centre V: alone 0.2536 | iso 0.2465 | ortho 0.2439 | SI evoked -0.032
+    lateral onto centre:  same->E 31.16  same->I 36.10  other->E 32.01  other->I 55.04
